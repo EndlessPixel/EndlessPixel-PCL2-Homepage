@@ -914,24 +914,38 @@
         </local:MyCard>
         <local:MyCard Title="2024/11/16" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
             <StackPanel Margin="25,40,23,15">
-                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="服务器核心版本升级，新增5个插件" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="服务器核心从900升级至902" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：Dynmap" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：WelcomePlugin" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：WorldEdit" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：WorldGuard" />
             </StackPanel>
         </local:MyCard>
         <local:MyCard Title="2024/11/13" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
             <StackPanel Margin="25,40,23,15">
-                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
-                    Text="服务器核心版本升级，更新1个插件，优化1个插件，修复1个问题，删除2个插件" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="服务器核心从896升级至900" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="更新了插件 Minimotd" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="优化了 Minimotd 插件的配置文件" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="修复了纯原版客户端无法进入服务器的问题，为此删除了两个模组" />
             </StackPanel>
         </local:MyCard>
         <local:MyCard Title="2024/11/09" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
             <StackPanel Margin="25,40,23,15">
-                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
-                    Text="服务器核心版本升级，新增1个插件，优化3个插件，汉化2个插件，更新1个插件，删除2个插件" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="服务器核心从895升级至896" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：万用皮肤补丁" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="修改了3个插件的配置" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="汉化了2个插件的配置" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="删除了3个插件" />
             </StackPanel>
         </local:MyCard>
         <local:MyCard Title="2024/11/02" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
             <StackPanel Margin="25,40,23,15">
-                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="服务器核心版本升级，新增4个插件，修复4个配置文件" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="服务器核心从894升级至895" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：铜锭利用插件，让玩家更充分利用铜锭资源制作装备和工具" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：楼梯坐功能，玩家可在任意楼梯上坐下" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：性能优化插件，减少延迟和卡顿" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：反外挂插件，升级反外挂系统以检测并阻止作弊" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="修复了4个配置文件问题" />
             </StackPanel>
         </local:MyCard>
     </StackPanel>
@@ -940,17 +954,24 @@
     <StackPanel Margin="25,40,23,15">
         <local:MyCard Title="2024/10/20" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
             <StackPanel Margin="25,40,23,15">
-                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="服务器核心版本升级，新增2个插件" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="服务器核心从890升级至894" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：假人插件，专为挂机设计" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增模组：进一步防止外挂行为" />
             </StackPanel>
         </local:MyCard>
         <local:MyCard Title="2024/10/19" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
             <StackPanel Margin="25,40,23,15">
-                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="优化3个插件描述" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="Tab插件优化：颜色代码文本可视性更高，查看在线玩家列表更清晰" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="TPA描述优化：说明更详细，并加入幽默元素" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="Minimotd内容优化：服务器 MOTD 配置更简洁美观" />
             </StackPanel>
         </local:MyCard>
         <local:MyCard Title="2024/10/13" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
             <StackPanel Margin="25,40,23,15">
-                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="服务器版本降级，新增10个模组，新增1个插件" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="服务器版本降级" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增模组：引入更多种类的结构，增加探索乐趣" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增模组：进一步防止外挂行为" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：反作弊插件，帮助维护游戏公平性" />
             </StackPanel>
         </local:MyCard>
     </StackPanel>
@@ -978,7 +999,7 @@
             HorizontalAlignment="Center"
             Margin="0,0,0,15" />
         <TextBlock
-            Text="版本 1.3.6"
+            Text="版本 1.3.7"
             FontWeight="Bold"
             FontSize="13"
             HorizontalAlignment="Center"
