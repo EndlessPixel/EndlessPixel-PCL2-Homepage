@@ -1,10 +1,23 @@
 ﻿<TextBlock TextWrapping="Wrap" Margin="0,0,0,20" Text="EndlessPixel服务器更新日志" Foreground="#0077FF"
     FontWeight="Bold" FontSize="24" />
+<local:MyCard Title="2027年1月的更新" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="25,40,23,15">
+        <local:MyCard Title="2027/1/2" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+            <StackPanel Margin="25,40,23,15">
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="更新了插件FakePlayer-CE" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="更新了服务端核心" />
+            </StackPanel>
+        </local:MyCard>
+    </StackPanel>
+</local:MyCard>
 <local:MyCard Title="2026年12月的更新" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
     <StackPanel Margin="25,40,23,15">
         <local:MyCard Title="2026/12/19" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
             <StackPanel Margin="25,40,23,15">
-                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增了插件VillagerUtil ArmorStandArms" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="新增了插件VillagerUtil ArmorStandArms" />
             </StackPanel>
         </local:MyCard>
         <local:MyCard Title="2026/12/18" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
@@ -18,7 +31,8 @@
             <StackPanel Margin="25,40,23,15">
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增了插件ViaRewind-Legacy-Support" />
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="更新了插件WederCheatDetector TAB" />
-                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="移除了插件Packetevents WederCheatDetector" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="移除了插件Packetevents WederCheatDetector" />
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
                     Text="更新了插件ViaAprilFools ViaBackwards ViaRewind ViaVersion，以实现支持Minecraft 26.4~1.7.2版本进入服务器" />
             </StackPanel>
@@ -976,7 +990,8 @@
         <local:MyCard Title="2024/11/02" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
             <StackPanel Margin="25,40,23,15">
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="服务器核心从894升级至895" />
-                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：铜锭利用插件，让玩家更充分利用铜锭资源制作装备和工具" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="新增插件：铜锭利用插件，让玩家更充分利用铜锭资源制作装备和工具" />
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：楼梯坐功能，玩家可在任意楼梯上坐下" />
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：性能优化插件，减少延迟和卡顿" />
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="新增插件：反外挂插件，升级反外挂系统以检测并阻止作弊" />
@@ -996,7 +1011,8 @@
         </local:MyCard>
         <local:MyCard Title="2024/10/19" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
             <StackPanel Margin="25,40,23,15">
-                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="Tab插件优化：颜色代码文本可视性更高，查看在线玩家列表更清晰" />
+                <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="Tab插件优化：颜色代码文本可视性更高，查看在线玩家列表更清晰" />
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="TPA描述优化：说明更详细，并加入幽默元素" />
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Text="Minimotd内容优化：服务器 MOTD 配置更简洁美观" />
             </StackPanel>
